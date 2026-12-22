@@ -44,7 +44,8 @@ The dock crops its contents to its own box. While icons are big, the extension l
 ```bash
 gnome-extensions pack --force \
   --schema=schemas/org.gnome.shell.extensions.dock-magnifier.gschema.xml \
-  --extra-source=LICENSE
+  --extra-source=LICENSE --extra-source=actors.js \
+  --extra-source=dockHook.js --extra-source=sharpIcons.js
 ```
 
 ## Licence
