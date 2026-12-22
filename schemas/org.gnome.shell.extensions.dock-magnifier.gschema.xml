@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.dock-magnifier" path="/org/gnome/shell/extensions/dock-magnifier/">
+    <key name="magnification" type="d">
+      <range min="1.0" max="3.0"/>
+      <default>1.7</default>
+      <summary>Size of the icon under the pointer, in times its normal size</summary>
+    </key>
+    <key name="reach" type="d">
+      <range min="1.0" max="5.0"/>
+      <default>2.0</default>
+      <summary>How many icons on each side grow along with it</summary>
+    </key>
+    <key name="spread" type="b">
+      <default>false</default>
+      <summary>Let neighbouring icons slide aside along the dock instead of overlapping</summary>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,9 @@
+{
+  "uuid": "dock-magnifier@mohamedaemara.github.io",
+  "name": "Dock Magnifier",
+  "description": "Magnifies the dock's icons as you point at them, like the macOS dock.\n\nIcons grow in place: the dock doesn't get wider, so open windows keep their size. While an icon is big, it is drawn from a larger image, so it stays sharp.\n\nNeeds Ubuntu Dock or Dash to Dock. In the settings you can choose how big icons get, how many neighbours grow along, and whether neighbours slide aside.",
+  "shell-version": ["50"],
+  "url": "https://github.com/MohamedAEmara/dock-magnifier",
+  "settings-schema": "org.gnome.shell.extensions.dock-magnifier",
+  "version-name": "1.0"
+}
