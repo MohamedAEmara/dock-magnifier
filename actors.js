@@ -69,10 +69,11 @@ class OverflowCatcher extends Clutter.Actor {
     }
 
     vfunc_pick(context) {
+        const [ax, ay] = this.get_transformed_position();
         for (const r of this.rects) {
             this.pick_box(context, new Clutter.ActorBox({
-                x1: r.x1 - this.x, y1: r.y1 - this.y,
-                x2: r.x2 - this.x, y2: r.y2 - this.y,
+                x1: r.x1 - ax, y1: r.y1 - ay,
+                x2: r.x2 - ax, y2: r.y2 - ay,
             }));
         }
     }
